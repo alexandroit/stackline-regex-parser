@@ -46,5 +46,8 @@
     "bloggify.js",
     "bloggify.json",
     "bloggify/"
-  ]
+  ],
+  "overrides": {
+    "glob@>=7.0.0 <8.0.0": "14.0.9"
+  }
 }
